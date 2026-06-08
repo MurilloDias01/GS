@@ -1,0 +1,342 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --title-color: #ffffff;
+    --highlight-color: #a255ff; 
+    --text-color: #eaeaea;
+    --background-blur: rgba(0, 0, 0, 0.4);
+    --btn-color: #22c55e;
+    --btn-hover: #16a34a;
+}
+
+html {
+   scroll-behavior: smooth;
+} 
+
+body {
+    font-family: "Arimo", sans-serif;
+    overflow-x: hidden; 
+}
+
+a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 16px; 
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--highlight-color);
+}
+
+ol {
+    list-style: none;
+}
+
+/* Seção Principal (Capa) */
+.hero {
+    position: relative;
+    color: #dddddd;
+    height: 100vh;
+    padding-inline: 4%; 
+    background-image: linear-gradient(to top, rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.2)),
+    url("../img/tela\ principal.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: flex-start;
+}
+
+
+.hero-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%; 
+    height: 80px; 
+    background-color: var(--background-blur);  
+    padding: 0 4%; 
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    z-index: 1000;
+}
+
+
+.hero-content {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    margin-top: 60px; 
+}
+
+.hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(32px, 5vw, 64px);
+    font-weight: 700;
+    color: var(--title-color);
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: var(--highlight-color);
+    text-shadow: 0 0 20px rgba(162, 85, 255, 0.4); 
+}
+
+.hero h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(16px, 2vw, 20px); 
+    line-height: 1.6;
+    color: #f0f0f0;
+    font-weight: 400;
+}
+
+.menu ol {
+    display: flex;
+    gap: 25px;
+}
+
+
+.logo-top img {
+    max-width: 180px;
+    height: auto;
+    display: block;
+}
+
+
+.botao {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 14px 32px;
+    background: var(--btn-color);
+    color: white;
+    border-radius: 30px; 
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+    transition: all 0.3s ease;
+}
+
+.botao:hover {
+    background: var(--btn-hover);
+    color: white;
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 20px rgba(34, 197, 94, 0.5);
+}
+
+
+.num-secao {
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+.tag-verde { color: #1b7343; }
+.tag-azul { color: #1a5c96; }
+
+
+.secao {
+    padding: 80px 4%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+/* Inverte a ordem das colunas para criar o efeito Z-pattern */
+.container.inverter {
+    flex-direction: row-reverse;
+}
+
+/* Colunas internas */
+.col-conteudo {
+    flex: 1;
+    max-width: 550px;
+}
+
+.col-conteudo h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(24px, 3.5vw, 36px);
+    color: #0b1e14; /* Tom escuro elegante para o texto */
+    line-height: 1.25;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.col-conteudo p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4a5568; /* Cinza confortável para leitura */
+}
+
+.col-imagem {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.col-imagem img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Estilo para as fotos com cantos arredondados do layout */
+.img-arredondada {
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+
+.cta-banner {
+    position: relative;
+    padding: 60px 4%;
+    background-image: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.4)), url("../img/tela\ principal.jpeg");
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+.cta-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-texto h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.cta-texto p {
+    color: #ccc;
+    font-size: 16px;
+}
+
+.btn-cta {
+    background: #22c55e;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.btn-cta:hover {
+    background: #16a34a;
+    transform: translateX(4px);
+}
+
+
+.footer-principal {
+    background-color: #030c14;
+    color: #94a3b8;
+    padding: 60px 4% 20px 4%;
+    font-size: 14px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.footer-col-brand {
+    max-width: 350px;
+}
+
+.footer-logo {
+    max-width: 160px;
+    margin-bottom: 15px;
+}
+
+.footer-col-brand p {
+    line-height: 1.5;
+}
+
+.footer-principal h3 {
+    color: #22c55e; 
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.footer-principal ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-col-nav a {
+    color: #94a3b8;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.footer-col-nav a:hover {
+    color: #ffffff;
+}
+
+.footer-col-team ul li {
+    color: #e2e8f0;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 20px auto 0 auto;
+    text-align: center;
+    font-size: 12px;
+    color: #64748b;
+}
+
+
+@media (max-width: 768px) {
+    .container, .container.inverter, .cta-container, .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 35px;
+    }
+    .col-imagem {
+        width: 100%;
+    }
+    .btn-cta {
+        align-self: flex-start;
+    }
+}
